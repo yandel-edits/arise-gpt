@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Dashboard } from './components/Dashboard';
 import { MessageSquare, Folder, LayoutGrid } from 'lucide-react';
 
@@ -16,7 +16,7 @@ function App() {
         {activeTab === 'tools' && <div className="p-8 text-center text-system-muted mt-20">Módulo de Herramientas en construcción (Fase 5)</div>}
       </main>
 
-      {/* Barra de Navegación Inferior (Estilo App Móvil/PWA) */}
+      {/* Barra de Navegación Inferior */}
       <nav className="fixed bottom-0 w-full glass border-t border-white/5 pb-safe pt-2 px-6 flex justify-between items-center z-50">
         <button 
           onClick={() => setActiveTab('home')}
